@@ -1,0 +1,17 @@
+{
+  "name": "yams",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Compteur de points Yams / Yatzee pour smartphone, hors ligne",
+  "scripts": {
+    "test": "node test/logic.test.js",
+    "android": "npx cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "6.2.0",
+    "@capacitor/core": "6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "6.2.0"
+  }
+}

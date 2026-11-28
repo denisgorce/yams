@@ -1,0 +1,6 @@
+{
+  "name": "yams-tests",
+  "private": true,
+  "scripts": { "test": "node logic.test.js && node ui.test.js" },
+  "devDependencies": { "jsdom": "24.1.0" }
+}

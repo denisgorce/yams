@@ -1,0 +1,13 @@
+{
+  "appId": "fr.yams.compteur",
+  "appName": "Yams",
+  "webDir": "www",
+  "backgroundColor": "#0b1220",
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
