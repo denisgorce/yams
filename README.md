@@ -2,6 +2,7 @@
 
 Application Android de comptage pour le Yams / Yatzee, 2 à 5 joueurs. Fonctionne entièrement hors ligne, aucune donnée ne quitte le téléphone.
 
+
 ## Contenu
 
 | Fichier | Rôle |
